@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+share/
+.webview2/
+settings.json
+*.zip
+*.user
+*.suo
+.vs/
